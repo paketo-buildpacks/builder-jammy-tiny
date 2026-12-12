@@ -1,0 +1,24 @@
+{
+  "builders": [
+    {
+      "name": "builder-jammy-tiny",
+      "path": ".",
+      "container_repository": "builder-jammy-tiny",
+      "test_runners": ["ubuntu-24.04"],
+      "test_data": [
+        {
+          "sample_dir": "go/mod",
+          "test_dir": "smoke/testdata/go"
+        },
+        {
+          "sample_dir": "java/native-image/spring-boot-native-image-maven",
+          "test_dir": "smoke/testdata/java-native-image"
+        },
+        {
+          "sample_dir": "procfile/procfile-sample",
+          "test_dir": "smoke/testdata/procfile"
+        }
+      ]
+    }
+  ]
+}
