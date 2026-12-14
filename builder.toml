@@ -5,8 +5,8 @@ uri = 'docker://docker.io/paketobuildpacks/go:4.24.1'
 version = '4.24.1'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java-native-image:14.17.0'
-version = '14.17.0'
+uri = 'docker://docker.io/paketobuildpacks/java-native-image:15.0.0'
+version = '15.0.0'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/java:23.0.0'
@@ -22,7 +22,7 @@ version = '0.21.32'
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/java-native-image'
-version = '14.17.0'
+version = '15.0.0'
 
 [[order]]
 [[order.group]]
@@ -41,5 +41,5 @@ version = '5.15.10'
 
 [stack]
 id = 'io.buildpacks.stacks.jammy.tiny'
-build-image = 'docker.io/paketobuildpacks/build-jammy-tiny:0.2.214'
+build-image = 'docker.io/paketobuildpacks/build-jammy-tiny:0.2.215'
 run-image = 'index.docker.io/paketobuildpacks/run-jammy-tiny:latest'
